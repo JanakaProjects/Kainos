@@ -1,0 +1,14 @@
+Hello 
+This is git command checking
+just checking again
+d
+d
+
+er3
+
+23d
+w
+e
+
+vim 
+| grep - search for a keyword
